@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+key.txt
+*.msi
+*.deb
+*.exe
+ts-install.sh
+*.log
